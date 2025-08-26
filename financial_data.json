@@ -1,0 +1,31 @@
+{
+    "company_info": {
+        "name": "Tech Solutions Inc.",
+        "period": "Year Ended December 31, 2024"
+    },
+    "financial_data": {
+        "revenue": 1000000,
+        "cost_of_goods_sold": 600000,
+        "operating_expenses": 200000,
+        "depreciation": 50000,
+        "interest_expense": 25000,
+        "tax_rate": 0.25,
+        "cash": 100000,
+        "accounts_receivable": 150000,
+        "inventory": 200000,
+        "prepaid_expenses": 25000,
+        "property_plant_equipment": 800000,
+        "accumulated_depreciation": 200000,
+        "accounts_payable": 100000,
+        "short_term_debt": 75000,
+        "long_term_debt": 300000,
+        "accrued_expenses": 50000,
+        "common_stock": 500000,
+        "retained_earnings": 250000,
+        "capital_expenditures": 100000,
+        "dividends_paid": 40000,
+        "stock_issued": 0,
+        "debt_issued": 50000,
+        "debt_repaid": 25000
+    }
+}
